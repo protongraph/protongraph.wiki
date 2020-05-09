@@ -1,4 +1,5 @@
 ## Getting started
++ [Installation guide](https://github.com/HungryProton/concept_graph/wiki/Installation-guide)
 + [Basic setup](https://github.com/HungryProton/concept_graph/wiki/Basic-setup)
 + [Nodes overview](https://github.com/HungryProton/concept_graph/wiki/Nodes-overview)
 + [Exposing variables in the inspector](https://github.com/HungryProton/concept_graph/wiki/Expose-variables-in-the-Inspector)
