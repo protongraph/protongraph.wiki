@@ -3,6 +3,7 @@
 ![inspector_prop](https://user-images.githubusercontent.com/52043844/81484541-60f11600-9246-11ea-831b-034037e09f5c.png)
 
 + Used to edit some parameters of your template without having to edit the template itself
++ This is like using the export keyword in GDscript.
 + **All the values in the template are shared across all instances**
 + **All the values in the inspector are local to the instance**
 
