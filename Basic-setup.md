@@ -41,3 +41,9 @@ A template is the actual node-graph we can edit.
 + **Right click** to bring up the add node menu
 + **Scroll** to move up and down
 + **Shift + Scroll** to move left and right
+
+## Note
+
++ The template **Autosave** feature is turned on by default. 
++ After editing something, it will wait for a few seconds before saving the template
++ The delay prevents the tool to spam save after every move, but that also means if you edit your template and quit the scene less than 4 seconds later, you will lose your changes so click that save button first.
