@@ -1,8 +1,7 @@
-+ [Home](https://github.com/HungryProton/concept_graph/wiki)
-+ [Getting started](https://github.com/HungryProton/concept_graph/wiki/Getting-started)
-  - [Basic setup](https://github.com/HungryProton/concept_graph/wiki/Basic-setup)
-  - [Nodes overview](https://github.com/HungryProton/concept_graph/wiki/Nodes-overview)
-  - [Exposing variables in the inspector](https://github.com/HungryProton/concept_graph/wiki/Expose-variables-in-the-Inspector)
-+ [Advanced topics](https://github.com/HungryProton/concept_graph/wiki/Advanced-topics)
-  - [Plugin architecture](https://github.com/HungryProton/concept_graph/wiki/Plugin-architecture)
-  - [Writing custom nodes](https://github.com/HungryProton/concept_graph/wiki/Writing-custom-nodes)
+## Getting started
++ [Basic setup](https://github.com/HungryProton/concept_graph/wiki/Basic-setup)
++ [Nodes overview](https://github.com/HungryProton/concept_graph/wiki/Nodes-overview)
++ [Exposing variables in the inspector](https://github.com/HungryProton/concept_graph/wiki/Expose-variables-in-the-Inspector)
+## Advanced topics
++ [Plugin architecture](https://github.com/HungryProton/concept_graph/wiki/Plugin-architecture)
++ [Writing custom nodes](https://github.com/HungryProton/concept_graph/wiki/Writing-custom-nodes)
