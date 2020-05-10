@@ -18,3 +18,8 @@ This add-on is still **in alpha**. It's not considered production ready, but if 
 + Make it fast
 
 Right now, we're still at the first phase, but it's moving along nicely.
+
+## IMPORTANT NOTE
++ The larger the graph, the more memory it consumes.
++ If you're facing a bug that freezes the whole editor, with a message like "Object deleted while awaiting callback" or similar looping in the console, go to your **project settings**, under **Memory** -> **Limits**, increase the **Message queue max size**.
++ This issue might disappear once I figure out why the multi-threading system doesn't work.
