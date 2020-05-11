@@ -12,9 +12,7 @@
   - I strongly suggest you to use [the godot plugin refresher](https://github.com/godot-extended-libraries/godot-plugin-refresher) to quickly reload any plugins.
   - Also, there's a bug that prevents you to reload the plugin when a scene containing a ConceptGraph is opened. This is a known issue but I don't have any leads on how to fix this yet.
 
-## Code structure
-
-### Header
+## Header
 ``` gdscript
 tool
 extends ConceptNode
@@ -26,7 +24,7 @@ extends ConceptNode
 
 ![create_new_node](https://user-images.githubusercontent.com/52043844/81550928-41123d00-9381-11ea-93c3-b451a5df4241.png)
 
-### Setting up the GraphNode properties
+## Setting up the GraphNode properties
 
 ``` gdscript
 func _init() -> void:
@@ -34,6 +32,7 @@ func _init() -> void:
 	display_name = "My custom node"
 	category = "You/Can/Nest/Categories/Like/This"
 	description = "A short description of what this does"
+       resizable = false
 
 	set_input(0, "Input name", ConceptGraphDataType.NODE)
 	set_input(1, "Force vector", ConceptGraphDataType.VECTOR)
@@ -43,7 +42,7 @@ func _init() -> void:
 
 The initialization takes place in the **_init** function. set_input and set_output will **not** work in _ready. Same goes for the other 4 variables, they need to be set in **_init**.
 
-#### ConceptNode variables
+### ConceptNode variables
 
 + **unique_id** : This is the class name, it needs to be unique so it doesn't collide with other ConceptNodes. This id is stored in the template file so once set, never change it again or it will break previous save files.
 + **display_name** : This is displayed in the GraphNode title. You can change this anytime without breaking anything unlike the unique_id. In this example **Make Multimesh** is the display_name.
@@ -53,8 +52,9 @@ The initialization takes place in the **_init** function. set_input and set_outp
 
 ![categories](https://user-images.githubusercontent.com/52043844/81552748-4fae2380-9384-11ea-8f19-481ae595fdfd.png)
 + **description** : This is displayed in the add node panel when you select a node before adding it to the graph. Keep it short but descriptive enough.
++ **resizable** : (Optional) Defaults to false, set to true to let the user resize your node. 
 
-#### Inputs and Output slots
+### Inputs and Output slots
 
 ``` gdscript
 set_input(input_id, "input name", input_type)
@@ -90,7 +90,33 @@ Output slots are on the right side of a node. They can be connected to multiple 
   - **ANY** - Not sure this is used anywhere yet
   - **MATH_CURVE** - built in Curve2D class, should probably be renamed CURVE2D
 
-### Actually doing something
+### Passing parameters to the default node GUI
++ **set_input** accepts a 4th parameter. It's a dictionary where you can adjust the behavior of the default GUI
++ set_input(0, "Seed", ConceptGraphDataType.SCALAR, {"step": 1, "value": 0})
++ Defaults to an empty dictionary
++ The available options depends on the **DataType**
+
+#### Available options:
++ Common options
+  - **value** - default value
++ Scalar options
+  - **max** - default to 1000
+  - **min** - default to 0
+  - **step** - the increment between to values, default to 0.001
+  - **exp** - spinbox uses exponential edit, default to true
+  - **allow_greater** - spinbox ignores the max parameter, default to true
+  - **allow_lesser** - spinbox ignores the min parameter, default to false
+  - **rounded** - spinbox rounds the value to the closest integer, default to false
++ String options
+  - **placeholder** - text to display when the line edit is empty, default to Text
+  - **expand** - expands the line edit width to fit the text, default to true
+
+
+### Using a custom GUI
++ **This section is under construction**
++ Take a look at the [comment node](https://github.com/HungryProton/concept_graph/blob/master/src/nodes/comment.gd) for a working example
+
+## Actually doing something
 
 ``` gdscript
 func _generate_outputs() -> void:
@@ -109,21 +135,21 @@ func _generate_outputs() -> void:
 
 + Override the function **_generate_outputs**. The plugin will take care of calling it once every time the whole simulation is generated.
 
-#### Retrieving inputs
+### Retrieving inputs
 + Use **get_input(id)** to retrieve the input connected to the slot id
   - This always returns an **Array** that contains object with the same type you defined in set_input.
   - You never know what node generated the input. All you access is the end result.
 + Use **get_input_single(id, default_value=null)** if you're not expecting an array but a single value.
   - Note that if an array was passed to this node, get_input_single will simply return the first value and ignore the rest
 
-#### Setting outputs
+### Setting outputs
 + Calling set_output() will populate a member variable called **output** for you.
 + **output** is a 2D **Array**
 + When another node asks for your node output, it will search in this **output** array for the result you created.
 + If you called set_output three times for example, **output[0], output[1] and output[2]** will automatically be initialized with an empty array, so you can call output[0].append() without initializing it yourself.
 + Simply feed output[id] with the appropriate values.
 
-## Template
+## Blank Template
 
 ``` gdscript
 tool
