@@ -5,5 +5,5 @@
 + [Exposing variables to the inspector](https://github.com/HungryProton/concept_graph/wiki/Exposing-variables-in-the-Inspector)
 + [Exposing nodes to the template](https://github.com/HungryProton/concept_graph/wiki/Accessing-tree-nodes-from-the-node-graph)
 ## Advanced topics
-+ [Plugin architecture](https://github.com/HungryProton/concept_graph/wiki/Plugin-architecture)
 + [Writing custom nodes](https://github.com/HungryProton/concept_graph/wiki/Writing-custom-nodes)
++ [Plugin architecture](https://github.com/HungryProton/concept_graph/wiki/Plugin-architecture)
