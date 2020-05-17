@@ -7,3 +7,4 @@
 ## Advanced topics
 + [Writing custom nodes](https://github.com/HungryProton/concept_graph/wiki/Writing-custom-nodes)
 + [Plugin architecture](https://github.com/HungryProton/concept_graph/wiki/Plugin-architecture)
++ [Contributing guidelines](https://github.com/HungryProton/concept_graph/wiki/Contributing-guidelines)
