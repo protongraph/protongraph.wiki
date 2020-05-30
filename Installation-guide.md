@@ -1,5 +1,5 @@
 ## Step 1 - Download the addon
-+ Create a folder name **concept_graph** in your project addons folder
++ Create a folder named **concept_graph** in your project addons folder
   - For some strange reason, it doesn't work if you give it another name, even though not a single path references that folder
 + Clone or download the repository into this new folder
 + You should end up with something like this
