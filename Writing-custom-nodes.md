@@ -169,5 +169,5 @@ func _init() -> void:
 func _generate_outputs() -> void:
 	var input := get_input(0)
 
-	output[0] = nodes
+	output[0] = input
 ```
