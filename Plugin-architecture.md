@@ -12,6 +12,8 @@ A Template is a GraphEdit node as well, so the interface is the same as the one 
 
 ## Execution flow and Multithreading
 
+/!\ This part is outdated /!\
+
 ![execution_flow_general](https://user-images.githubusercontent.com/52043844/81615707-553a5680-93e2-11ea-9925-65900b3dc7a0.png)
 (**Right click** > **View Image** to see that in a better resolution)
 
