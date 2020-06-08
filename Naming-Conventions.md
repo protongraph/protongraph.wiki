@@ -21,6 +21,7 @@
   - **Generators** - Create a new object or data
   - **Modifiers** - Edit existing data
   - **Converters** - Transform existing data in another type
+  - **Utilities** - Special category for nodes like `Comment` and `Reroute` that only affect the graph edit and not the generation itself
 + Follow with the data type affected by the node
   - **Inspector** - Everything related to the inspector panel (only under inputs)
   - **Transforms** - Edit the nodes transform
