@@ -6,6 +6,12 @@
 
 ## Nodes
 
+### Nodes unique id
++ Snake case only
++ Never change it once it's set
+  - This id is stored in the save files
+  - Changing them later will break backwards compatibility
+
 ### Categories
 + Delimited by slashes
 + Start with the purpose of the node
@@ -28,9 +34,3 @@
 + Purpose first, then data
 + Capitalize important words
   - Words like "of", "a" and so on don't need to be capitalized 
-
-### Nodes unique id
-+ Snake case only
-+ Never change it once it's set
-  - This id is stored in the save files
-  - Changing them later will break backwards compatibility
