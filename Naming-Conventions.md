@@ -29,6 +29,7 @@
   - **Inspector** - Everything related to the inspector panel (only under inputs)
   - **Transforms** - Edit the nodes transform
   - **Meshes, Curves ...** - Anything else
+  - In case of a **converter** node, the data type is the source type from which you convert
 + Add an extra 2D or 3D category if the node needs both variants
   - If the node can only exist under a single domain or exists under both at the same time, it's not necessary to mention it
 + No final slash needed
