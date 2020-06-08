@@ -31,6 +31,6 @@
 
 ### Nodes names
 + Keep them short but explicit enough
-+ Purpose first, then data
++ Keep them natural, but in doubt : Purpose first, then data
 + Capitalize important words
   - Words like "of", "a" and so on don't need to be capitalized 
