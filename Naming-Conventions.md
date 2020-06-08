@@ -23,6 +23,14 @@
   - If the node can only exist under a single domain or exists under both at the same time, it's not necessary to mention it
 + No final slash needed
 
-### Node names
+### Nodes names
 + Keep them short but explicit enough
 + Purpose first, then data
++ Capitalize important words
+  - Words like "of", "a" and so on don't need to be capitalized 
+
+### Nodes unique id
++ Snake case only
++ Never change it once it's set
+  - This id is stored in the save files
+  - Changing them later will break backwards compatibility
