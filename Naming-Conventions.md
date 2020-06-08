@@ -1,0 +1,28 @@
+## File names
++ Snake case only
++ No capital letters
+  - Caps are not handled the same way across different operating systems and should be avoided in files and folders names
++ Try to match the node unique id
+
+## Nodes
+
+### Categories
++ Delimited by slashes
++ Start with the purpose of the node
+  - **Inputs** - Expose nodes from the editor to the graph editor
+  - **Outputs** - Take something from the graph editor to the outside (to the scene tree, files, console output...)
+  - **Maths** - Apply math operations on base types
+  - **Generators** - Create a new object or data
+  - **Modifiers** - Edit existing data
+  - **Converters** - Transform existing data in another type
++ Follow with the data type affected by the node
+  - **Inspector** - Everything related to the inspector panel (only under inputs)
+  - **Transforms** - Edit the nodes transform
+  - **Meshes, Curves ...** - Anything else
++ Add an extra 2D or 3D category if the node needs both variants
+  - If the node can only exist under a single domain or exists under both at the same time, it's not necessary to mention it
++ No final slash needed
+
+### Node names
++ Keep them short but explicit enough
++ Purpose first, then data
