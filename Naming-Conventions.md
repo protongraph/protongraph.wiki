@@ -14,6 +14,8 @@
 
 ### Categories
 + Delimited by slashes
++ Capitalize each words
++ Spaces allowed
 + Start with the purpose of the node
   - **Inputs** - Expose nodes from the editor to the graph editor
   - **Outputs** - Take something from the graph editor to the outside (to the scene tree, files, console output...)
@@ -21,6 +23,7 @@
   - **Generators** - Create a new object or data
   - **Modifiers** - Edit existing data
   - **Converters** - Transform existing data in another type
+  - **Flow Control** - Conditionals, loops and other nodes affecting the graph flow
   - **Utilities** - Special category for nodes like `Comment` and `Reroute` that only affect the graph edit and not the generation itself
 + Follow with the data type affected by the node
   - **Inspector** - Everything related to the inspector panel (only under inputs)
