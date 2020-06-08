@@ -8,3 +8,6 @@
 + [Writing custom nodes](https://github.com/HungryProton/concept_graph/wiki/Writing-custom-nodes)
 + [Plugin architecture](https://github.com/HungryProton/concept_graph/wiki/Plugin-architecture)
 + [Contributing guidelines](https://github.com/HungryProton/concept_graph/wiki/Contributing-guidelines)
+## Contributing
++ [General guidelines](https://github.com/HungryProton/concept_graph/wiki/Contributing-guidelines)
++ [Naming conventions](https://github.com/HungryProton/concept_graph/wiki/Naming-Conventions)
