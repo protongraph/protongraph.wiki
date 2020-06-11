@@ -39,7 +39,7 @@
 + Capitalize important words
   - Words like "of", "a" and so on don't need to be capitalized 
 + In order of priority, use one of these rules when possible:
-  - **Start with the Purpose, then the Target*
+  - **Start with the Purpose, then the Target**
     + Use a verb to describe the purpose
     + Mostly applicable with generators and modifiers
   - **Start with the Input, then then Output**
