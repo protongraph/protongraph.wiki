@@ -36,6 +36,12 @@
 
 ### Nodes names
 + Keep them short but explicit enough
-+ Purpose first, then data
 + Capitalize important words
   - Words like "of", "a" and so on don't need to be capitalized 
++ In order of priority, use one of these rules when possible:
+  - Purpose first, Target then
+    + Use a verb to describe the purpose
+    + Mostly applicable with generators and modifiers
+  - Input first, Output then
+    + Use this with converters nodes
+
