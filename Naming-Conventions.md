@@ -38,10 +38,13 @@
 + Keep them short but explicit enough
 + Capitalize important words
   - Words like "of", "a" and so on don't need to be capitalized 
-+ In order of priority, use one of these rules when possible:
++ In order of priority, use these rules when possible:
   - **Start with the Purpose, then the Target**
     + Use a verb to describe the purpose
     + Mostly applicable with generators and modifiers
   - **Start with the Input, then then Output**
     + Use this with converters nodes
-+ If the same node exists for both 2D and 3D, append the 2D or 3D at the end of the name
+  - **Put the mode in parenthesis**
+    + When there's multiple way to do something described with the same verb
+    + `Tesselate (Curvature)` for example. There's three different way to tessellate a curve so the specificity is put between parenthesis.
+  - Append the 2D or 3D suffix at the end of the name if the node exists for both
