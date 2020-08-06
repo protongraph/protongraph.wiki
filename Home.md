@@ -2,24 +2,31 @@
 
 ## Overview
 
-Concept Graph is a free node based content creation tool integrated in the Godot game engine.
-The node graph is composed of many small independent nodes connected together to create a complex result.
+ConceptGraph is a node-based tool for content creation and procedural generation.  
+You connect small individual nodes to create a complex graph that dictates the generation rules and create a complex result.
 
-![concept_graph_0 2](https://user-images.githubusercontent.com/52043844/81483494-f092c680-923e-11ea-81c1-31032ddc58a6.png)
+![image](https://user-images.githubusercontent.com/52043844/82753238-77f64300-9dc4-11ea-9526-f7ada2883abc.png)
 
 ## Current status
 
-This add-on is still **in alpha**. It's not considered production ready, but if you want to play around with it, I'd love to hear your feedback on the UI, general usability, features or anything else. If you want to contribute to the code, head oven to the **Advanced topics** section to get familiar with the code-base architecture.
+This software is still **in alpha* and is not considered production ready. However, if you want to play around with it, I'd love to hear your feedback on the UI, general usability, features or anything else. If you want to contribute to the code, head over to the **Advanced topics** section to get familiar with the code-base architecture.
 
 ## Roadmap
 
-+ Make it work
-+ Make it user friendly
-+ Make it fast
++ **Make a proof of concept** - Done
++ **Turn the Godot add-on in a standalone software** - Done
++ **Write the documentation** - In progress
+  - Even though a lot of things may change, the overall structure should remain the same.
++ **Improve the experience**
+  - This mean making the tool more user friendly and improving the user interface.
+  - Feedback from the community is needed to know where to focus the work.
++ **Make it fast**
+  - Right now, the bulk of the application is written in GDScript. Even though it's very easy to maintain, some of the 
+    performance critical nodes could benefit from a C++ rewrite.
+  - Multithreading is only used to prevent the editor from freezing when the application regenerate the result. Using a
+    thread pool where it's possible would greatly enhance performance.
++ **Add more features**
 
-Right now, we're still at the first phase, but it's moving along nicely.
-
-## IMPORTANT NOTE
-+ The larger the graph, the more memory it consumes.
-+ If you're facing a bug that freezes the whole editor, with a message like "Object deleted while awaiting callback" or similar looping in the console, go to your **project settings**, under **Memory** -> **Limits**, increase the **Message queue max size**.
+The last three items are ongoing goals with no specific order. We're always trying to make this software a better one.
+Most of the work is driven by community feedback.
 
