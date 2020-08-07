@@ -89,7 +89,7 @@ Everything connected to **Preview** nodes is shown here.
 
 
 ### Scene Tree
-The scene tree is on the left of the viewport. It displays every object shown in the 3D view split in two categories, **Input** and **Output*.
+The scene tree is on the left of the viewport. It displays every object shown in the 3D view split in two categories, **Input** and **Output**.
 
 Everything under the Input section can be manipulated directly from the 3D view. It includes most of the 3D nodes found under the Input section in the create node window.
 
