@@ -1,48 +1,43 @@
-**This whole page is under construction. There is a lot more nodes than I thought so listing everything here will take a lot of time**
-
 ## Nodes types
 
-Available nodes fall in two main categories : 
-+ **Positioning** nodes
-+ **Mesh generation** nodes
+Most of the available nodes fall under these three main categories:
 
-What does that mean? Take a look at this screenshot:
+- **Generators**
+  + Creates data from a set of parameters. You probably want to start from one of these.
+- **Modifiers**
+  + Takes data in input and transform it into something else.
+  + The modified data retains the same type as the input data.
+    - Example: Nodes that move things around fall under this category
+- **Converters**
+  + These nodes convert the input data in another data type
+  + Example: Nodes that convert Bezier Curves into Vector Curve
 
-![tree_mesh](https://user-images.githubusercontent.com/52043844/81484940-06f24f80-924a-11ea-9432-330c9b9a4f77.png)
+The other nodes are more about 
 
-The whole tree (on the right) is made out of a trunk mesh, that was **generated** by the add-on and exactly one small leaves mesh that was authored in Blender, but duplicated and **positioned** by the add-on.
+- **Math**
+  + These nodes perform mathematical operations between numbers or vectors.
 
-Currently, there's only a few generation nodes. The bulk of the functionality covers the positioning part but that will evolve over time.
+- **Flow Control**
+  + Change the execution flow of the graph.
+  + This is where you find condition nodes (equivalent `if` in programming).
+  + Loops will be available from there when they will be implemented.
 
-Here's a rough overview of what kind of nodes you can find in the addon. If you need specific details, clicking on each nodes will show a small description of what they do in the create node panel.
+- **Input**
+  + Take something from outside of the graph editor and expose it to other nodes.
+  + This include loading external resources or accessing global variables.
 
-### Inspector nodes
-[See the dedicated page on inspector properties](https://github.com/HungryProton/concept_graph/wiki/Exposing-variables-in-the-Inspector)
+- **Output**
+  + Take something from the graph editor and expose it to the outside.
+  + Includes exporting meshes to a portable format or simply displaying your result in another part of the application.
 
-### Curves nodes
+- **Utilities**
+  + Anything that doesn't impact the generation logic but help you as a designer fall under this category.
+  + Includes `Comments` nodes or anything that helps you clean and organize your graph.
 
-#### Curve generators
-+ These nodes create new path objects with default shapes
-+ Line creates a single line, polygon creates a circle with x vertices and so on
+## Alternative grouping
 
-#### Curve converters
-+ In Godot, a path node is a container for a Curve3D object
-+ Some nodes (mostly the mesh generation ones) can't operate on a bezier curve directly, but need a "curve" made of points, so we need the following conversion:
+When opening the create node panel, you'll notice that the nodes follow the same organization. If you prefer to group everything by type instead, so all the mesh related nodes are together no matter if its for creating new mesh or converting them into something else, tick the `Group by type` button.
 
-![curve_to_vector_curve](https://user-images.githubusercontent.com/52043844/81486425-03b09100-9255-11ea-809c-4ea3e36708cd.png)
-
-+ In concept graph, the right curve is called a **Vector curve**
-+ There's three ways to convert a curve:
-  - Based on curvature, creating more points in turns and less points in straight parts
-  - Constant sampling conversion, that create new points at regular interval, regardless of the curvature
-  - Raw conversion : One bezier control point becomes a vector point. This doesn't work well on smooth curves where the In and Out controls are different that zero.
-
-#### Curve operations
-+ Apply special curve algorithm on a curve.
-+ There's only Midpoint displacement for now
-
-### Transforms
-+ A lot of nodes to edit transforms
-
+![image](https://user-images.githubusercontent.com/52043844/89680475-50a71080-d8f3-11ea-8f2d-6e47224bf39a.png)
 
 
