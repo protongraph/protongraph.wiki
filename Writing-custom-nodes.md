@@ -5,12 +5,9 @@
 
 ## Making the tool detect your new node
 
-+ Create your new script somewhere under **addons/concept_graph/src/nodes**
-+ Any script under this folder will be automatically detected and added to the available nodes **when the plugin is enabled**
-  - Which means simply saving your script won't be enough to see the result
-  - You need to reload the plugin each time
-  - I strongly suggest you to use [the godot plugin refresher](https://github.com/godot-extended-libraries/godot-plugin-refresher) to quickly reload any plugins.
-  - Also, there's a bug that prevents you to reload the plugin when a scene containing a ConceptGraph is opened. This is a known issue but I don't have any leads on how to fix this yet.
++ Create your new script somewhere under **nodes** and put it in the proper category.
++ Any script under this folder will be automatically detected and added to the available nodes when the application is started.
+
 
 ## Header
 ``` gdscript
@@ -20,7 +17,6 @@ extends ConceptNode
 
 + Make sure the tool keyword is present
 + Every node MUST inherit from ConceptNode
-+ **DO NOT** add a class_name, otherwise it will appear in the scene tree's create node menu and we don't want that
 
 ![create_new_node](https://user-images.githubusercontent.com/52043844/81550928-41123d00-9381-11ea-93c3-b451a5df4241.png)
 
@@ -108,6 +104,7 @@ Output slots are on the right side of a node. They can be connected to multiple 
   - **allow_lesser** - spinbox ignores the min parameter, default to false
   - **rounded** - spinbox rounds the value to the closest integer, default to false
 + String options
+  - **text** - default value
   - **placeholder** - text to display when the line edit is empty, default to Text
   - **expand** - expands the line edit width to fit the text, default to true
 
@@ -162,8 +159,8 @@ func _init() -> void:
 	category = ""
 	description = ""
 
-	set_input(0, "", ConceptGraphDataType.ANY)
- 	set_output(0, "", ConceptGraphDataType.ANY)
+	set_input(0, "input_name", ConceptGraphDataType.ANY)
+ 	set_output(0, "output_name", ConceptGraphDataType.ANY)
 
 
 func _generate_outputs() -> void:
