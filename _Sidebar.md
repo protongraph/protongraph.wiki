@@ -5,6 +5,7 @@
 ## Nodes overview
 + [Node categories](https://github.com/HungryProton/concept_graph/wiki/Nodes-overview)
 + [Exposing variables to the inspector](https://github.com/HungryProton/concept_graph/wiki/Exposing-variables-in-the-Inspector)
++ [Different types of curves](https://github.com/HungryProton/concept_graph/wiki/Different-types-of-Curves)
 
 ## Advanced topics
 + [Writing custom nodes](https://github.com/HungryProton/concept_graph/wiki/Writing-custom-nodes)
